@@ -8,6 +8,9 @@ on:
 jobs:
   build:
     runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: pesproj
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -30,4 +33,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: PES_Immersion_Manager-windows-exe
-          path: dist/PES_Immersion_Manager.exe
+          path: pesproj/dist/PES_Immersion_Manager.exe
